@@ -1,0 +1,43 @@
+name: demo_project
+description: "A premium news application with AI Chat powered by Groq."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State Management
+  provider: ^6.1.2
+
+  # Backend
+  supabase_flutter: ^2.8.0
+
+  # UI & Fonts
+  google_fonts: ^6.2.1
+  lucide_icons: ^0.257.0
+  cached_network_image: ^3.4.1
+
+  # Environment Variables
+  flutter_dotenv: ^5.2.1
+
+  # HTTP
+  http: ^1.2.2
+
+  # Utils
+  intl: ^0.19.0
+  shimmer: ^3.0.0
+  timeago: ^3.7.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - .env
